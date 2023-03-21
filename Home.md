@@ -1,3 +1,4 @@
+## Welcome to the P team "Kotlin-In-Action" study!
 
 * [코틀린 소개](https://github.com/P-Study/Kotlin-In-Action/wiki/CH01.-%EC%BD%94%ED%8B%80%EB%A6%B0-%EC%86%8C%EA%B0%9C-(%EC%9D%B4%ED%9D%AC%EC%B0%AC))
 
