@@ -18,6 +18,6 @@ Welcome to the P team "Kotlin-In-Action" study!
 
 * [제네릭스](https://github.com/P-Study/Kotlin-In-Action/wiki/CH09.-%EC%A0%9C%EB%84%A4%EB%A6%AD%EC%8A%A4-(%EC%9D%B4%ED%9D%AC%EC%B0%AC))
 
-* 애노테이션과 리플렉션
+* [애노테이션과 리플렉션](https://github.com/P-Study/Kotlin-In-Action/wiki/CH10.-%EC%95%A0%EB%85%B8%ED%85%8C%EC%9D%B4%EC%85%98%EA%B3%BC-%EB%A6%AC%ED%94%8C%EB%A0%89%EC%85%98-(%EC%9D%B4%ED%9D%AC%EC%B0%AC))
 
 * DSL 만들기
